@@ -1,0 +1,58 @@
+import type { Testimonial } from "@/types";
+
+export const testimonials: Testimonial[] = [
+  {
+    id: "t1",
+    name: "Priya Sharma",
+    location: "Mumbai, Maharashtra",
+    avatar: "PS",
+    rating: 5,
+    text: "Aayog Ayurveda's Ashwagandha has genuinely transformed my sleep. After years of restless nights, I finally feel rested and rejuvenated every morning. The quality is unmatched.",
+    product: "Ashwagandha Root Powder",
+  },
+  {
+    id: "t2",
+    name: "Rajesh Kumar",
+    location: "Delhi, NCR",
+    avatar: "RK",
+    rating: 5,
+    text: "The Triphala capsules have done wonders for my digestion. I have tried many brands but none compare to the purity and efficacy of Aayog. Completely natural and no side effects.",
+    product: "Triphala Digestive Capsules",
+  },
+  {
+    id: "t3",
+    name: "Ananya Krishnan",
+    location: "Bangalore, Karnataka",
+    avatar: "AK",
+    rating: 5,
+    text: "The Neem & Turmeric Face Oil gave me the clearest skin I have had in years. My dermatologist was actually impressed! So happy I switched to Ayurvedic skincare.",
+    product: "Neem & Turmeric Face Oil",
+  },
+  {
+    id: "t4",
+    name: "Dr. Meera Pillai",
+    location: "Kochi, Kerala",
+    avatar: "MP",
+    rating: 5,
+    text: "As an Ayurvedic practitioner, I have high standards. Aayog's formulations are authentic, potent, and prepared with genuine care. I recommend them to all my patients.",
+    product: "Classic Chyawanprash",
+  },
+  {
+    id: "t5",
+    name: "Vikram Nair",
+    location: "Chennai, Tamil Nadu",
+    avatar: "VN",
+    rating: 5,
+    text: "The Mahanarayan oil is extraordinary for my arthritis. Years of joint pain have reduced significantly with consistent use. This is the real power of traditional Ayurveda.",
+    product: "Mahanarayan Pain Relief Oil",
+  },
+  {
+    id: "t6",
+    name: "Sunita Agarwal",
+    location: "Jaipur, Rajasthan",
+    avatar: "SA",
+    rating: 5,
+    text: "Brahmi capsules have been a revelation for my anxiety and focus at work. I feel calmer, sharper, and more balanced. Truly nature's gift for modern life stress.",
+    product: "Brahmi Calm & Focus",
+  },
+];
